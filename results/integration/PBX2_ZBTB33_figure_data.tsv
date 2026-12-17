@@ -1,0 +1,5 @@
+status	n_genes	significant_genes	non_significant_genes	percentage	association	TFOI
+NO	6442	1814	4628	28.1589568457001	No promoter overlap	PBX2
+YES	1797	563	1234	31.3299944351697	Promoter-associated	PBX2
+NO	8263	2369	5894	28.6699745855016	No promoter overlap	ZBTB33
+YES	568	191	377	33.6267605633803	Promoter-associated	ZBTB33

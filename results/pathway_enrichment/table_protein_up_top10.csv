@@ -1,0 +1,6 @@
+"source","term_name","term_id","adjusted_p_value","term_size","intersection_size","intersections"
+"GO:CC","ankyrin-1 complex","GO:0170014",0.00453,6,5,"GYPB,P02724-2,SLC4A1,EPB42,AQP1"
+"KEGG","Hematopoietic cell lineage","KEGG:04640",0.0109,17,7,"P02724-2,TFRC,ITGB3,ITGA2B,GP1BB,ANPEP,CR2"
+"GO:MF","hemoglobin binding","GO:0030492",0.0151,7,5,"HBD,HBE1,SLC4A1,HBB,AHSP"
+"GO:BP","one-carbon compound transport","GO:0019755",0.0163,12,6,"A0A494C057,HBD,HBE1,AQP1,HBB,AQP3"
+"GO:BP","gas transport","GO:0015669",0.0296,13,6,"A0A494C057,HBD,HBE1,BPGM,AQP1,HBB"

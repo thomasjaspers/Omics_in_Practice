@@ -1,0 +1,7 @@
+Design: ~Timepoint
+Matched replicate blocking: FALSE
+Reference: 0h
+Biological replicates per timepoint: 3
+Adjusted p-value threshold: 0.05
+Absolute log2 fold-change threshold: 1
+Genes of interest: ZBTB2, PBX2

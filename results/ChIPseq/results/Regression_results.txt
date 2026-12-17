@@ -1,0 +1,23 @@
+
+Call:
+lm(formula = model_formula, data = data)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-5.7341 -0.1116 -0.1116 -0.0786 14.1540 
+
+Coefficients:
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)   0.111555   0.005891  18.938  < 2e-16 ***
+ZBTB33_log2   0.094921   0.004516  21.020  < 2e-16 ***
+PBX2_log2     0.036605   0.002613  14.011  < 2e-16 ***
+H3K27ac_log2  0.390636   0.006391  61.127  < 2e-16 ***
+H3K4me3_log2  0.537417   0.007456  72.081  < 2e-16 ***
+H3K27me3_log2 0.977541   0.132914   7.355 1.93e-13 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 1.413 on 78893 degrees of freedom
+Multiple R-squared:  0.4227,	Adjusted R-squared:  0.4227 
+F-statistic: 1.155e+04 on 5 and 78893 DF,  p-value: < 2.2e-16
+

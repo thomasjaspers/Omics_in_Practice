@@ -1,0 +1,4 @@
+sample	assembly	biological_replicates	descriptive_name
+SRR094334	GRCh38	K562_H3K27ac	K562_H3K27ac_rep1
+SRR094336	GRCh38	K562_H3K27me3	K562_H3K27me3_rep1
+SRR094345	GRCh38	K562_H3K4me3	K562_H3K4me3_rep1

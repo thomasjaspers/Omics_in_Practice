@@ -1,0 +1,54 @@
+# tab-separated file of the samples
+samples: samples.tsv
+
+# pipeline file locations
+result_dir: /scratch/thomasjaspers/chipseq/results  # on scratch
+genome_dir: /scratch/thomasjaspers/genomes  # own symlinked copy of the shared genome
+fastq_dir: ./fastq  # where to look for the fastqs
+
+
+# contact info for multiqc report and trackhub
+email: yourmail@here.com
+
+# produce a UCSC trackhub?
+create_trackhub: true
+
+# how to handle replicates
+biological_replicates: fisher  # change to "keep" to not combine them
+technical_replicates: merge    # change to "keep" to not combine them
+
+# which trimmer to use
+trimmer: fastp
+
+# which aligner to use
+aligner: bwa-mem
+
+# filtering after alignment
+remove_blacklist: true
+min_mapping_quality: 30
+only_primary_align: true
+remove_dups: true
+
+# should the final output be stored as cram files (instead of bam) to save storage?
+store_as_cram: false
+
+# peak caller
+peak_caller:
+  macs2:
+      --buffer-size 10000
+#  genrich:
+#      -y -q 0.05
+
+# how much peak summits will be extended by (on each side) for the final count table
+# (e.g. 100 means a 200 bp wide peak)
+slop: 100
+
+# whether or not to run gimme maelstrom to infer differential motifs
+run_gimme_maelstrom: false
+
+# differential peak analysis
+# for explanation, see: https://vanheeringen-lab.github.io/seq2science/content/DESeq2.html
+#contrasts:
+#  - 'biological_replicates_gd7ectoderm_tl10bmesoderm'
+
+markduplicates: MAX_FILE_HANDLES_FOR_READ_ENDS_MAP=999
